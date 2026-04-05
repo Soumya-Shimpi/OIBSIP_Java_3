@@ -1,5 +1,4 @@
-# OIBSIP_Java_3
-#ATM Interface (Java Project)
+# ATM Interface (Java Project)
 
 ## Objective
 
